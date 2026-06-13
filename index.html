@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sweet Treats — Dessert Recipes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">Sweet Treats</div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <div class="dropdown">
+          <a href="#" class="active">Categories ▾</a>
+          <div class="dropdown-content">
+            <a href="popular.html">Most Popular</a>
+            <a href="quick.html">Quick & Easy</a>
+            <a href="two-ingredients.html">Two-Ingredient Desserts</a>
+            <a href="classic.html">Classic Desserts</a>
+          </div>
+        </div>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+  </header>
+
+  <section class="motto">
+    Indulge in Sweet Moments — Simple Desserts Made Easy!
+  </section>
+
+  <main class="container">
+    <!-- Feature cards -->
+    <section class="features">
+      <div class="feature-card">
+        <img src="image/cc.jpg" alt="Most Popular">
+        <h2><a href="popular.html">Most Popular</a></h2>
+        <p>Our readers’ all-time favorite desserts you can’t miss.</p>
+      </div>
+      <div class="feature-card">
+        <img src="image/fb.webp" alt="Quick and Easy">
+        <h2><a href="quick.html">Quick & Easy</a></h2>
+        <p>Desserts ready in under 30 minutes for instant cravings.</p>
+      </div>
+      <div class="feature-card">
+        <img src="image/nutella-cake.jpg" alt="2 ingredients">
+        <h2> <a href="two-ingredients.html">Two Ingredients</a></h2>
+        <p>Minimal ingredients, maximum taste — whip up magic fast!</p>
+      </div>
+    </section>
+
+    <!-- Latest Articles -->
+    <section class="latest">
+      <h2>Latest Uploaded Articles</h2>
+      <div class="posts-grid" id="recipeList">
+        <article class="card">
+          <img src="image/lava.jpg"  alt="Chocolate Cake">
+          <div class="card-body">
+            <h3 style="color: #7c2d12">Decadent Chocolate Lava Cake</h3>
+            <p style="color: #9a5200">A gooey, rich chocolate cake baked to perfection.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="image/vanilla-cupcakes.jpg" alt="Cupcakes">
+          <div class="card-body">
+            <h3 style="color: #7c2d12">Quick Vanilla Cupcakes</h3>
+            <p style="color: #9a5200">Fluffy and light cupcakes topped with creamy frosting.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="image/honey-cookies.webp" alt="Cookies">
+          <div class="card-body">
+            <h3 style="color: #7c2d12">Two-Ingredient Cookies</h3>
+            <p style="color: #9a5200">Simple yet delicious cookies ready in minutes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+      <div class="box-img"><img src="image/foot.png" alt="footer png"></div>
+     <div class="box">
+            <h3>Follow Us</h3>
+            <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+            <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+            <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="#"><i class="fab fa-pinterest"></i> Pinterest</a>
+        </div>
+    <p class="footer-text">© 2025 Sweet Treats — Dessert Recipes for Everyday Joy.</p>
+  </footer>
+
+  <script src="index.js"></script>
+  <script src="recipe.js"></script>
+  <script src="recipe-page.js"></script>
+</body>
+
+</html>
